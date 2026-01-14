@@ -1,0 +1,13 @@
+{
+  "name": "Responsible",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nome do responsável"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

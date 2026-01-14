@@ -1,0 +1,26 @@
+{
+  "name": "AppSettings",
+  "type": "object",
+  "properties": {
+    "project_title": {
+      "type": "string",
+      "description": "Título do projeto"
+    },
+    "logo_url": {
+      "type": "string",
+      "description": "URL da logo"
+    },
+    "gantt_title": {
+      "type": "string",
+      "description": "Título do cronograma Gantt"
+    },
+    "dashboard_title": {
+      "type": "string",
+      "description": "Título do dashboard"
+    },
+    "flashcards_title": {
+      "type": "string",
+      "description": "Título dos flashcards"
+    }
+  }
+}

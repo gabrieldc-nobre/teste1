@@ -1,0 +1,46 @@
+{
+  "name": "Task",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nome da tarefa"
+    },
+    "category": {
+      "type": "string",
+      "description": "Categoria da tarefa"
+    },
+    "details": {
+      "type": "string",
+      "description": "Detalhamento da tarefa"
+    },
+    "responsible": {
+      "type": "string",
+      "description": "Responsável pela tarefa"
+    },
+    "observations": {
+      "type": "string",
+      "description": "Observações"
+    },
+    "progress": {
+      "type": "number",
+      "description": "Progresso em porcentagem (0-100)"
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Data de início"
+    },
+    "end_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Data de término"
+    }
+  },
+  "required": [
+    "name",
+    "category",
+    "start_date",
+    "end_date"
+  ]
+}
